@@ -1,20 +1,20 @@
 {
-  "name": "beem_africa_python_sdk",
-  "package": "beem-africa-python-sdk",
-  "version": "1.0.0",
-  "title": "مكتبة beem_africa_python_sdk — مكتبة beem_africa_sdk للغة APL للغة APL",
-  "description": "مكتبة beem_africa_sdk للغة APL. كلمات عربية للغة APL تلف حزمة beem_africa_sdk.",
-  "entry": "beem_africa_python_sdk_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "beem-africa-python-sdk"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "beem_africa_python_sdk"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-beem_africa_python_sdk"
+ "name": "beem_africa_python_sdk",
+ "package": "beem-africa-python-sdk",
+ "version": "1.0.0",
+ "title": "مكتبة beem_africa_python_sdk للغة APL",
+ "description": "مكتبة beem_africa_sdk للغة APL. كلمات عربية للغة APL تلف حزمة beem_africa_sdk.",
+ "entry": "beem_africa_python_sdk_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "beem-africa-python-sdk"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "beem_africa_python_sdk"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-beem_africa_python_sdk"
 }
